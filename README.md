@@ -6,7 +6,9 @@ Lending Lens uses six months of billing and repayment history to estimate the pr
 
 ## Problem statement
 
-Only 22.12% of customers in the dataset defaulted. A model that predicted no defaults would achieve 77.88% accuracy while missing every default. This project examines how to identify more defaults while keeping the number of accounts requiring review manageable.
+Accurately predicting credit card default is challenging due to class imbalance, differences in customer repayment behaviour and the complex relationships between financial variables. Conventional machine learning and deep learning models may achieve high predictive accuracy while failing to identify a substantial proportion of customers who subsequently default. Furthermore, poorly calibrated probabilities and inappropriate classification thresholds can lead to missed defaults or excessive account reviews.
+
+The limited interpretability of complex predictive models also makes it difficult to understand the factors influencing individual predictions. Therefore, this project aims to compare machine learning and deep learning models, evaluate probability calibration and classification thresholds, and integrate explainable artificial intelligence (XAI) and large language models (LLMs) to provide understandable and evidence-based explanations of credit default predictions.
 
 ## Research questions
 
